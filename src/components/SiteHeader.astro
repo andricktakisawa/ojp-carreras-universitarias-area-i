@@ -1,0 +1,19 @@
+---
+const navItems = [
+  { href: '/', label: 'Inicio' },
+  { href: '/carreras', label: 'Carreras' },
+  { href: '/universidades', label: 'Universidades' },
+  { href: '/guia-orientacion', label: 'Guía' },
+  { href: '#acerca', label: 'Acerca de' }
+];
+---
+<header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+    <a href="/" class="font-semibold text-brand-primary">Vocación Área I</a>
+    <nav class="flex items-center gap-4 text-sm font-medium text-slate-700">
+      {navItems.map((item) => (
+        <a class="transition hover:text-brand-primary" href={item.href}>{item.label}</a>
+      ))}
+    </nav>
+  </div>
+</header>

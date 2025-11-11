@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "ingenieria-en-computacion",
+    "name": "Ingeniería en Computación",
+    "area": "AREA_I",
+    "summary": "Diseña software y hardware crítico. No es solo programar, es entender sistemas completos.",
+    "profile_ingress": "Disfrutas resolver problemas lógicos, te interesan las matemáticas discretas y puedes concentrarte horas.",
+    "profile_egress": "Egresas capaz de crear plataformas, optimizar infraestructura y liderar proyectos tecnológicos.",
+    "labor_fields": ["Desarrollo de software", "Infraestructura de TI", "Ciberseguridad"],
+    "tags": ["STEM", "Alta demanda", "Computación"],
+    "fit_for": ["Personas metódicas", "Quienes disfrutan depurar y documentar"],
+    "not_for": ["Quienes evitan matemáticas", "Si buscas resultados inmediatos"],
+    "effort_truths": {
+      "must": ["Horas diarias de práctica en código", "Refuerzo constante en matemáticas"],
+      "avoid": ["Creer que con un bootcamp es suficiente"]
+    },
+    "universities": [
+      {
+        "university_id": "unam",
+        "campus": "FI, Ciudad Universitaria",
+        "modality": "Escolarizado",
+        "duration_years": 5,
+        "tuition_type": "publica",
+        "admission_exam": "UNAM",
+        "plan_url": "https://www.fi.unam.mx/es/Oferta/LIC/Ingenieria-en-Computacion",
+        "city": "CDMX"
+      },
+      {
+        "university_id": "ipn",
+        "campus": "ESIME Zacatenco",
+        "modality": "Escolarizado",
+        "duration_years": 4,
+        "tuition_type": "publica",
+        "admission_exam": "IPN",
+        "plan_url": "https://www.esimez.ipn.mx",
+        "city": "CDMX"
+      },
+      {
+        "university_id": "tec",
+        "campus": "Monterrey, CDMX",
+        "modality": "Escolarizado",
+        "duration_years": 4.5,
+        "tuition_type": "privada",
+        "admission_exam": "Tec admission",
+        "plan_url": "https://tec.mx/es/ingeniero-en-computacion",
+        "city": "Multicampus"
+      }
+    ],
+    "similar_careers": ["ingenieria-mecatronica", "ingenieria-en-datos"]
+  },
+  {
+    "slug": "ingenieria-mecatronica",
+    "name": "Ingeniería Mecatrónica",
+    "area": "AREA_I",
+    "summary": "Integra mecánica, electrónica y control para automatizar procesos reales.",
+    "profile_ingress": "Te gusta desarmar cosas, entender cómo funcionan y trabajas bien en equipo.",
+    "profile_egress": "Puedes diseñar robots, celdas automatizadas y sistemas embebidos confiables.",
+    "labor_fields": ["Automatización", "Industria 4.0", "Manufactura"],
+    "tags": ["STEM", "Hardware", "Campo práctico"],
+    "fit_for": ["Personas curiosas con paciencia para prototipar"],
+    "not_for": ["Si odias laboratorios", "Quienes no toleran iteraciones"],
+    "effort_truths": {
+      "must": ["Horas en taller", "Refuerzo en cálculo, física y programación"],
+      "avoid": ["Esperar robots listos desde el día 1"]
+    },
+    "universities": [
+      {
+        "university_id": "ipn",
+        "campus": "UPIITA",
+        "modality": "Escolarizado",
+        "duration_years": 4.5,
+        "tuition_type": "publica",
+        "admission_exam": "IPN",
+        "plan_url": "https://www.upiita.ipn.mx",
+        "city": "CDMX"
+      },
+      {
+        "university_id": "tec",
+        "campus": "Monterrey",
+        "modality": "Escolarizado",
+        "duration_years": 4.5,
+        "tuition_type": "privada",
+        "admission_exam": "Tec admission",
+        "plan_url": "https://tec.mx/es/ingenieria-mecatronica",
+        "city": "Monterrey"
+      },
+      {
+        "university_id": "anahuac",
+        "campus": "Norte",
+        "modality": "Escolarizado",
+        "duration_years": 4.25,
+        "tuition_type": "privada",
+        "admission_exam": "Propio",
+        "plan_url": "https://anahuac.mx/ingenieria-mecatronica",
+        "city": "CDMX"
+      }
+    ],
+    "similar_careers": ["ingenieria-en-computacion", "ingenieria-robotica"]
+  },
+  {
+    "slug": "ingenieria-ambiental",
+    "name": "Ingeniería Ambiental",
+    "area": "AREA_I",
+    "summary": "Diseña soluciones para mitigar impactos ambientales con ciencia dura, no solo activismo.",
+    "profile_ingress": "Te mueve resolver problemas reales de agua, aire y energía con datos.",
+    "profile_egress": "Dominas normatividad, modelado y remediación.",
+    "labor_fields": ["Consultoría ambiental", "Energía", "Gobierno"],
+    "tags": ["Impacto social", "STEM"],
+    "fit_for": ["Personas persistentes"],
+    "not_for": ["Si buscas solo hablar de sustentabilidad sin entrar a números"],
+    "effort_truths": {
+      "must": ["Trabajo de campo", "Procesar normativa extensa"],
+      "avoid": ["Pensar que es pura biología"]
+    },
+    "universities": [
+      {
+        "university_id": "uam",
+        "campus": "Azcapotzalco",
+        "modality": "Escolarizado",
+        "duration_years": 4,
+        "tuition_type": "publica",
+        "admission_exam": "UAM",
+        "plan_url": "https://www.azc.uam.mx",
+        "city": "CDMX"
+      },
+      {
+        "university_id": "unam",
+        "campus": "FES Zaragoza",
+        "modality": "Escolarizado",
+        "duration_years": 4.5,
+        "tuition_type": "publica",
+        "admission_exam": "UNAM",
+        "plan_url": "https://www.zaragoza.unam.mx",
+        "city": "CDMX"
+      },
+      {
+        "university_id": "tec",
+        "campus": "Toluca",
+        "modality": "Escolarizado",
+        "duration_years": 4.5,
+        "tuition_type": "privada",
+        "admission_exam": "Tec admission",
+        "plan_url": "https://tec.mx",
+        "city": "Toluca"
+      }
+    ],
+    "similar_careers": ["ingenieria-energias", "ingenieria-civil"]
+  },
+  {
+    "slug": "actuaria",
+    "name": "Actuaría",
+    "area": "AREA_I",
+    "summary": "Modela riesgo con estadística avanzada. Mucho cálculo, nada de adivinar.",
+    "profile_ingress": "Te gustan problemas abstractos y no te asusta estudiar solo varias horas.",
+    "profile_egress": "Eres capaz de diseñar productos financieros, evaluaciones de riesgo y proyecciones serias.",
+    "labor_fields": ["Seguros", "Finanzas cuantitativas", "Análisis de datos"],
+    "tags": ["Matemáticas", "Alta exigencia"],
+    "fit_for": ["Personas pacientes", "Fan de números"],
+    "not_for": ["Si odias estadística"],
+    "effort_truths": {
+      "must": ["Estudio diario", "Base sólida en probabilidad"],
+      "avoid": ["Pensar que solo es Excel"]
+    },
+    "universities": [
+      {
+        "university_id": "unam",
+        "campus": "Facultad de Ciencias",
+        "modality": "Escolarizado",
+        "duration_years": 4.5,
+        "tuition_type": "publica",
+        "admission_exam": "UNAM",
+        "plan_url": "https://www.fciencias.unam.mx",
+        "city": "CDMX"
+      },
+      {
+        "university_id": "anahuac",
+        "campus": "Norte",
+        "modality": "Escolarizado",
+        "duration_years": 4,
+        "tuition_type": "privada",
+        "admission_exam": "Propio",
+        "plan_url": "https://anahuac.mx/actuaria",
+        "city": "CDMX"
+      }
+    ],
+    "similar_careers": ["matematicas-aplicadas", "finanzas-cuantitativas"]
+  }
+]

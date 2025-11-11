@@ -1,0 +1,57 @@
+[
+  {
+    "id": "unam",
+    "name": "Universidad Nacional Autónoma de México",
+    "type": "publica",
+    "city": "Ciudad de México",
+    "website": "https://www.unam.mx",
+    "description": "La UNAM concentra investigación y oferta amplia en ciencias físico-matemáticas e ingenierías con colegiaturas simbólicas.",
+    "strengths": ["Investigación", "Oferta STEM", "Infraestructura"],
+    "campuses": ["Ciudad Universitaria", "FI", "FES Aragón"],
+    "tuition_note": "Inscripción simbólica, cuotas voluntarias"
+  },
+  {
+    "id": "ipn",
+    "name": "Instituto Politécnico Nacional",
+    "type": "publica",
+    "city": "Ciudad de México",
+    "website": "https://www.ipn.mx",
+    "description": "Formación aplicada con enfoque ingenieril y vinculación temprana con industria.",
+    "strengths": ["Aplicación", "Laboratorios", "Cultura politécnica"],
+    "campuses": ["Zacatenco", "Santo Tomás"],
+    "tuition_note": "Cuotas accesibles"
+  },
+  {
+    "id": "uam",
+    "name": "Universidad Autónoma Metropolitana",
+    "type": "publica",
+    "city": "Ciudad de México",
+    "website": "https://www.uam.mx",
+    "description": "Sistema trimestral y proyectos modulares que desarrollan pensamiento crítico.",
+    "strengths": ["Trimestral", "Investigación aplicada"],
+    "campuses": ["Azcapotzalco", "Iztapalapa", "Cuajimalpa"],
+    "tuition_note": "Cuotas simbólicas"
+  },
+  {
+    "id": "tec",
+    "name": "Tecnológico de Monterrey",
+    "type": "privada",
+    "city": "Monterrey / Estados",
+    "website": "https://tec.mx",
+    "description": "Modelo Tec21 con retos reales, laboratorios avanzados y red empresarial global.",
+    "strengths": ["Innovación", "Networking", "Internacionalización"],
+    "campuses": ["Monterrey", "CDMX", "Guadalajara"],
+    "tuition_note": "Colegiatura alta, becas competitivas"
+  },
+  {
+    "id": "anahuac",
+    "name": "Universidad Anáhuac",
+    "type": "privada",
+    "city": "CDMX / México",
+    "website": "https://www.anahuac.mx",
+    "description": "Plan formativo integral con énfasis en ética profesional y liderazgo.",
+    "strengths": ["Acompañamiento", "Programas duales"],
+    "campuses": ["Norte", "Sur", "Querétaro"],
+    "tuition_note": "Colegiatura alta" 
+  }
+]
